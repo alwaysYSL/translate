@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Two overlapping speech bubbles. Drawn inside the 66dp safe zone of a 108dp adaptive icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,34h28a6,6 0,0 1,6 6v16a6,6 0,0 1,-6 6H44l-9,8v-8h-3a6,6 0,0 1,-6 -6V40a6,6 0,0 1,6 -6z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.6"
+        android:pathData="M70,46h6a6,6 0,0 1,6 6v16a6,6 0,0 1,-6 6h-3v8l-9,-8H54a6,6 0,0 1,-6 -6v-2h12a10,10 0,0 0,10 -10z" />
+</vector>
