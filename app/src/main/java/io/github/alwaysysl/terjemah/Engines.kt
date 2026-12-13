@@ -14,7 +14,7 @@ class GeminiEngine(private val apiKey: String) : Engine {
             .put("system_instruction", Prompt.system(tone))
             .put("input", text)
             .put("store", false)
-            .put("generation_config", JSONObject().put("thinking_level", "minimal").put("max_output_tokens", 2048))
+            .put("generation_config", JSONObject().put("thinking_level", "low").put("max_output_tokens", 2048))
             .put(
                 "response_format",
                 JSONObject().put("type", "text").put("mime_type", "application/json").put("schema", Prompt.schema()),
